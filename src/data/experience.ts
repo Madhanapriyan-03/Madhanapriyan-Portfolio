@@ -15,7 +15,7 @@ export const experience: Experience[] = [
   {
     id: "peralsithub",
     company: "PeralsItHub",
-    role: "AI and Software Development",
+    role: "Associate Python Developer",
     mode: "onsite",
     location: "Chennai",
   },
